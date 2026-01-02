@@ -1,10 +1,10 @@
-sever: # 前端端口/web服务器端口
-  port:7777
+server: # 前端端口/web服务器端口
+  port: 7777
 spring:
   datasource: #数据库
-    url: jdbc:mysql://localhost:3306/xm_blog?characterEncoding=utf-8&serverTimezone=Asia/Shanghai # 存放在本地/数据库名称
+    url: jdbc:mysql://localhost:3306/sg_blog?characterEncoding=utf-8&serverTimezone=Asia/Shanghai # 存放在本地/数据库名称
     username: root
-    password: ${MYSQL_PASSWORD}
+    password: 1234
     driver-class-name: com.mysql.cj.jdbc.Driver #驱动
   servlet: #文件上传
     multipart:
